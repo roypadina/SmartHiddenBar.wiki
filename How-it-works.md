@@ -48,7 +48,8 @@ With Screen Recording and **Real menu bar icons** selected, the app takes one di
 
 Things the code works around:
 
-- Status-item clicks carry **no modifier flags or click count**, so ⌥ is read from the current modifier state and double click is detected by waiting out the double-click interval.
+- Status-item clicks carry **no modifier flags or click count**, so ⌥ is read from the current modifier state. There is no double click: clicks act at once. Our icon is drawn by MenuBarAgent, so a click on it first reaches the app's global "click outside" monitor; a bar closed less than 0.5 s earlier counts as still open.
+- Assessment mode blocks Notification Center even when `com.apple.notificationcenterui` is allowed, so a click on the clock (`com.apple.menuextra.clock`, found by AX hit test) releases the allow-list until Notification Center has no on-screen window.
 - There are **no per-item status windows**: the bar is one "Menubar" window, so icons are cropped from a display capture and include the bar's wallpaper tint.
 - Hidden items are **parked** near (0, screen bottom), not removed; Accessibility keeps reporting items at their old frames while they are hidden.
 - Menu item images are **hidden by default**, so mirrored rows set image visibility explicitly.

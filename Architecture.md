@@ -4,7 +4,7 @@ One small Swift target, no dependencies beyond system frameworks (AppKit, SwiftU
 
 | File | Responsibility |
 |---|---|
-| `main.swift` | App entry and the `Lister` app delegate: status item, click handling (toggle, double click, ⌥-click, right-click), the right-click menu, the icon bar panel, global shortcut registration, location check (`/Applications`), first-run hint, auto-rehide timer, menu mirroring and replay. Also the `--list` command-line mode and the log helper. |
+| `main.swift` | App entry and the `Lister` app delegate: status item, click handling (per-display click mode, ⌥-click, right-click), hover / empty-bar click and clock click monitors, the right-click menu, the icon bar panel, global shortcut registration, location check (`/Applications`), first-run hint, auto-rehide timer, menu mirroring and replay. Also the `--list` command-line mode and the log helper. |
 | `Hiding.swift` | Hiding via the private `MenuBarClientCore` assessment-mode allow-list: activate/release, building the allow-list from item positions, the 5 s refresh, re-apply after wake or display change, fail-open handling. |
 | `AX.swift` | Accessibility helpers: reading `AXExtrasMenuBar` items for every app (`extras()`), on-bar/parked/notch detection, opening, closing and pressing real menus. |
 | `Icons.swift` | Icon for a row: the app icon, or the item's real look cropped from a ScreenCaptureKit capture of the menu bar strip, cached per bundle id, item index and bar brightness. |
@@ -23,7 +23,7 @@ click / shortcut  ->  icon bar (last, filtered to off-bar)  ->  show() -> mirror
 ```
 
 - `last` is the latest inventory; the menu and the icon bar read it and never walk Accessibility on the main thread.
-- Defaults (`UserDefaults`): `hidden`, `autoRehideSeconds`, `iconStyle` (`app` or `real`), `iconBarNames`, `firstRunHintShown`, plus the shortcut settings.
+- Defaults (`UserDefaults`): `hidden`, `autoRehideSeconds`, `iconStyle` (`app` or `real`), `iconBarNames`, `firstRunHintShown`, `clickModes` (display name → `cycle` / `toggle` / `bar`), `alwaysHidden`, `knownApps`, `newApps`, `hoverReveal`, `clickEmptyBar`, plus the shortcut settings.
 - It is an accessory app (`LSUIElement`): no Dock icon, no main window.
 
 See [How it works](How-it-works) for the behavior behind each step.

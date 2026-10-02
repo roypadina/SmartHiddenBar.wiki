@@ -4,29 +4,35 @@
 
 | Action | Result |
 |---|---|
-| **Left click** | Hide / show everything left of the icon. A single click waits out the system double-click interval before it acts. |
-| **⌥-click**, **double click**, or the **icon bar shortcut** | Open the icon bar: everything currently off the bar, under the SmartHiddenBar icon. Same action again closes it. |
+| **Left click** | The display's **click mode** (Settings → Click), acting at once: **Show → icon bar → hide** (click 1 shows items, click 2 opens the icon bar with what's still off the bar, click 3 hides; default on the built-in display), **Show / hide** (default on external displays), or **Icon bar only**. |
+| **⌥-click** or the **icon bar shortcut** | Open the icon bar: everything currently off the bar, under the SmartHiddenBar icon. Same action again closes it. |
 | **Click an icon in the icon bar** | That item's menu pops up under the SmartHiddenBar icon. |
-| **Right-click** (or **⌃-click**) | Menu: the "Always hidden" items, Show/Hide items, Settings… (⌘,), Quit (⌘Q). |
+| **Right-click** (or **⌃-click**) | Menu: Show/Hide items · Apps ▸ · Settings… · Quit. |
 | **Right-click the icon bar** | The same menu. |
-| **Show/hide shortcut** | Same as a single click: toggles hiding. |
+| **Hover empty menu bar space** (optional) | After about 0.3 s, items show; they hide again when the pointer leaves the bar. |
+| **Click empty menu bar space** (optional) | Show / hide. Clicks between two icons don't count: the bar must be empty 20 pt either side. |
+| **Click the clock** while hiding is active | Hiding lifts so Notification Center can open (macOS blocks it otherwise), and comes back when it closes. |
 
-Both shortcuts are configurable in Settings: you record any key combination for each.
+Five global shortcuts are recordable in Settings:
 
 | Shortcut | Default | Does |
 |---|---|---|
-| Icon bar shortcut | ⌃⌥B | Opens/closes the icon bar. Works even when macOS hides our own icon. |
-| Show/hide shortcut | none | Toggles hiding, like a single click. |
+| Show/hide items | off | Toggles hiding. |
+| Icon bar | ⌃⌥B | Opens/closes the icon bar. Works even when macOS hides our own icon. |
+| List apps | off | Pops up the Apps menu under the icon. |
+| Settings | off | Opens Settings. |
+| Quit | off | Quits. |
+
+Record: click the shortcut field, press a combo with ⌃, ⌥ or ⌘. Esc cancels, Delete or Off clears.
 
 The icon bar closes on **Esc** or any click outside it. Esc is observed, not consumed, so the frontmost app also receives it.
 
 ### The right-click menu
 
-- **Always hidden** section: items macOS itself keeps off the bar (no room, notch). It lists only those. Items that SmartHiddenBar hides are one ⌥-click away in the icon bar. See [FAQ](FAQ#what-does-always-hidden-mean).
 - **Grant Accessibility…** appears first if Accessibility is not granted.
-- **Show items / Hide items**, **Settings…**, **Quit**.
-
-Pick an item in the "Always hidden" list and its menu is mirrored under the icon, same as from the icon bar.
+- **Show items / Hide items**.
+- **Apps ▸**: every third-party menu bar app, icon + name, alphabetical. Pick one and its menu is mirrored under the icon.
+- **Settings…**, **Quit**.
 
 ### Menu mirroring
 
@@ -34,16 +40,28 @@ Choosing a hidden item opens its real menu, copies it, closes it, and pops the c
 
 ## Settings reference
 
-Open from the right-click menu (**Settings…**, ⌘,). Window title: "SmartHiddenBar Settings".
+Open from the right-click menu (**Settings…**). Window title: "SmartHiddenBar Settings".
 
 ### General
 
 | Control | Options | Effect |
 |---|---|---|
 | Launch at login | on / off | Registers the app as a login item. If macOS needs approval, an **Open Login Items** button appears. |
-| Auto-rehide after | Never, 5 s, 10 s, 30 s, 60 s | After you show items, hide them again after this delay. Never = stay shown until you hide them. |
-| Icon bar shortcut | recordable, default ⌃⌥B | Global shortcut that opens/closes the icon bar. |
-| Show/hide shortcut | recordable | Global shortcut that toggles hiding like a single click. |
+| Auto-rehide after | Never, 5 s, 10 s, 30 s, 60 s, When the pointer leaves the menu bar | After you show items, hide them again after the delay, or as soon as the pointer has been in the menu bar and left it (never while a menu or the icon bar is open). |
+| Show items when hovering empty menu bar space | on / off | See the table above. |
+| Click empty menu bar space to show / hide | on / off | See the table above. |
+| Shortcuts | recordable | The five shortcuts above. |
+
+### Click
+
+One picker per display (by display name): **Show → icon bar → hide**, **Show / hide**, **Icon bar only**. ⌥-click always opens the icon bar.
+
+### Always hidden
+
+| Control | Options | Effect |
+|---|---|---|
+| New menu bar apps | Show normally / Always hide | Always hide: an app SmartHiddenBar has never seen goes straight onto the list below. The first run only records what's already there. |
+| One switch per menu bar app | on / off | On: the app stays off the bar even while items are shown. Reach it from the icon bar. |
 
 ### Hidden items
 
@@ -64,4 +82,4 @@ Version, repo link, **Reveal log** (shows `~/Library/Logs/SmartHiddenBar.log` in
 
 - Items right of the SmartHiddenBar icon stay visible; items left of it hide. Move the icon with ⌘-drag.
 - Hiding is per app. See [FAQ](FAQ#hiding-is-per-app-not-per-icon).
-- Quitting the app restores the full bar. "Show items" does too, until the auto-rehide timer (if set) hides it again.
+- Quitting the app restores the full bar. "Show items" does too (except always-hidden apps), until auto-rehide hides it again.

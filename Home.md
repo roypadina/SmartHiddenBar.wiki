@@ -13,7 +13,7 @@ brew install --cask roypadina/tap/smarthiddenbar
 - **[Permissions](Permissions)**: Accessibility (required), Screen Recording (optional), what to do after an update.
 - **[How it works](How-it-works)**: the allow-list, the Accessibility inventory, menu mirroring, real icons, macOS 27 findings.
 - **[Troubleshooting](Troubleshooting)**: icon hidden, permission lost, nothing hides, conflicts with other menu bar apps.
-- **[FAQ](FAQ)**: per app vs per icon, "Always hidden", safety, Apple's own items.
+- **[FAQ](FAQ)**: per app vs per icon, always-hidden apps, safety, Apple's own items.
 - **[Building from source](Building-from-source)**: `build.sh`, signing, release zip, log path.
 - **[Architecture](Architecture)**: source files and what each one does.
 - **[Credits & Support](Credits-and-Support)**: Hidden Bar, license, Ko-fi.
@@ -23,8 +23,8 @@ brew install --cask roypadina/tap/smarthiddenbar
 1. Install with the command above and move/keep the app in `/Applications`. It must run from there.
 2. Open it. Grant **Accessibility** when macOS asks (System Settings → Privacy & Security → Accessibility). See [Permissions](Permissions).
 3. First run: **⌘-drag** the SmartHiddenBar icon to the right of the items you want hidden. Everything left of it hides.
-4. **Click** the icon to hide or show them. **⌥-click**, **double-click** or the icon bar shortcut (default ⌃⌥B) opens the icon bar with everything currently off the bar.
-5. **Right-click** the icon for the "Always hidden" list, Settings and Quit.
+4. **Click** the icon to hide or show them (the click mode is set per display in Settings). **⌥-click** or the icon bar shortcut (default ⌃⌥B) opens the icon bar with everything currently off the bar.
+5. **Right-click** the icon for Show/Hide, the Apps list, Settings and Quit.
 
 ## What it does
 

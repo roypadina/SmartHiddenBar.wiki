@@ -6,7 +6,11 @@ Yes. The macOS 27 allow-list works on bundle ids, not individual items. An app w
 
 ## What does "Always hidden" mean?
 
-Items macOS itself keeps off the bar: no room left, or behind the notch. They appear in the right-click menu under **Always hidden**. Items that SmartHiddenBar hides are not listed there; they are in the icon bar (⌥-click, double click or the shortcut).
+Apps you switch on in Settings → **Always hidden** stay off the bar even while items are shown. They, and items macOS itself keeps off the bar (no room, behind the notch), are in the icon bar (⌥-click, the click mode or the shortcut).
+
+## Why can't I open Notification Center?
+
+macOS blocks Notification Center while the hiding allow-list is active, even if Notification Center is allowed. SmartHiddenBar works around it: a click on the clock lifts hiding until Notification Center closes, so hidden items show meanwhile.
 
 ## Does quitting restore my menu bar?
 
