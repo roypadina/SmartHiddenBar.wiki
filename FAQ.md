@@ -1,0 +1,57 @@
+# FAQ
+
+## Hiding is per app, not per icon
+
+Yes. The macOS 27 allow-list works on bundle ids, not individual items. An app with several items hides or shows them together. See [How it works](How-it-works#hiding-the-allow-list).
+
+## What does "Always hidden" mean?
+
+Items macOS itself keeps off the bar: no room left, or behind the notch. They appear in the right-click menu under **Always hidden**. Items that SmartHiddenBar hides are not listed there; they are in the icon bar (⌥-click, double click or the shortcut).
+
+## Does quitting restore my menu bar?
+
+Yes. The hiding lasts only while the app holds the allow-list. Quit, crash or **Show items** and the full bar comes back.
+
+## Is it safe? Does it phone home?
+
+Open source (MIT). No network access, no analytics, no accounts. It writes a log and preferences locally. It does use a **private macOS API**, so a macOS update can break hiding; the app then leaves everything visible.
+
+## Why does it need Accessibility?
+
+To read other apps' menu bar items and menus, and to press them. Without it nothing can be listed or mirrored. See [Permissions](Permissions).
+
+## Why do I have to re-grant Accessibility after every update?
+
+Releases are ad-hoc signed (no paid Apple Developer ID), so each build has a different signature and macOS forgets the grant. See [Permissions](Permissions#after-an-update).
+
+## Why isn't it notarized?
+
+Notarization needs a paid Apple Developer ID. Until then the first launch needs right-click → Open, or `xattr -dr com.apple.quarantine`. See [Installation](Installation#first-launch-not-notarized). Prefer not to trust a binary? [Build from source](Building-from-source).
+
+## Does it work on macOS 26 or earlier?
+
+No. It requires macOS 27 and its private MenuBarClientCore API.
+
+## Can I hide Control Center, Wi-Fi or the clock?
+
+No. Apple's own items are always allowed.
+
+## Can it hide one icon of an app and keep another?
+
+No (per app).
+
+## Why does the Screen Recording prompt keep coming back?
+
+macOS asks roughly monthly whether to keep allowing screen access. It is only needed for real menu bar icons; with app icons you can leave it off.
+
+## How do I move the icon?
+
+⌘-drag it. Items left of it hide; items right of it stay.
+
+## Where are the settings and the log?
+
+Preferences: defaults domain `com.roypadina.SmartHiddenBar`. Log: `~/Library/Logs/SmartHiddenBar.log`.
+
+## I use Hidden Bar, Ice or Thaw.
+
+Quit them first. See [Troubleshooting](Troubleshooting#conflicts-with-hidden-bar-ice-thaw-and-similar).

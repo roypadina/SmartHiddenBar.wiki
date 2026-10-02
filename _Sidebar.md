@@ -1,0 +1,18 @@
+### SmartHiddenBar
+
+- [Home](Home)
+- [Installation](Installation)
+- [Usage](Usage)
+- [Permissions](Permissions)
+- [How it works](How-it-works)
+- [Troubleshooting](Troubleshooting)
+- [FAQ](FAQ)
+- [Building from source](Building-from-source)
+- [Architecture](Architecture)
+- [Credits & Support](Credits-and-Support)
+
+---
+
+- [Repo](https://github.com/roypadina/SmartHiddenBar)
+- [Releases](https://github.com/roypadina/SmartHiddenBar/releases)
+- [Support ☕](https://ko-fi.com/roypadina)
