@@ -15,6 +15,5 @@
 
 - [Repo](https://github.com/roypadina/SmartHiddenBar)
 - [Releases](https://github.com/roypadina/SmartHiddenBar/releases)
-- [Support ☕](https://ko-fi.com/roypadina)
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/roypadina)
