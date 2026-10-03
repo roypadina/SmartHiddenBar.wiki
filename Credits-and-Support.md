@@ -10,7 +10,11 @@ The hiding approach and the private-API shim pattern come from **[Hidden Bar](ht
 
 ## Support
 
-If SmartHiddenBar tidies your menu bar, you can support it on Ko-fi, optional and always appreciated: **[ko-fi.com/roypadina](https://ko-fi.com/roypadina)**. A star on the repo helps just as much.
+If SmartHiddenBar tidies your menu bar, you can support its development — it's optional and always appreciated.
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/roypadina)
+
+A ⭐ on the repo helps just as much.
 
 ## Bugs and questions
 
