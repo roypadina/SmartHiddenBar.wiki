@@ -6,9 +6,10 @@
 |---|---|
 | **Left click** | The display's **click mode** (Settings → Click), acting at once: **Show → icon bar → hide** (click 1 shows items, click 2 opens the icon bar with what's still off the bar, click 3 hides; default on the built-in display), **Show / hide** (default on external displays), or **Icon bar only**. |
 | **⌥-click** or the **icon bar shortcut** | Open the icon bar: everything currently off the bar, under the SmartHiddenBar icon. Same action again closes it. |
-| **Click an icon in the icon bar** | That item's menu pops up under the SmartHiddenBar icon. |
+| **Click an icon in the icon bar** | That item's menu pops up under the SmartHiddenBar icon. Right-click does the same: over Accessibility, third-party menu bar items only offer a press. |
+| **Hover an icon in the icon bar** | Its app name (and the item's label, if it has one) after about 0.2 s. |
 | **Right-click** (or **⌃-click**) | Menu: Show/Hide items · Apps ▸ · Settings… · Quit. |
-| **Right-click the icon bar** | The same menu. |
+| **Right-click empty space in the icon bar** | The same menu. |
 | **Hover empty menu bar space** (optional) | After about 0.3 s, items show; they hide again when the pointer leaves the bar. |
 | **Click empty menu bar space** (optional) | Show / hide. Clicks between two icons don't count: the bar must be empty 20 pt either side. |
 | **Click the clock** while hiding is active | Hiding lifts so Notification Center can open (macOS blocks it otherwise), and comes back when it closes. |
@@ -68,7 +69,8 @@ One picker per display (by display name): **Show → icon bar → hide**, **Show
 | Control | Options | Effect |
 |---|---|---|
 | Icons | App icons / Real menu bar icons | App icons use each app's icon. Real icons are crops of the actual menu bar items and need Screen Recording. Without that permission, app icons are shown. Choosing "Real" asks for Screen Recording if not yet granted. |
-| Show names in icon bar | on / off | Adds the app name under each icon. Icons always have a tooltip with the item name. |
+| Icon size in icon bar | 16–48 pt (default 24) | Height of each icon in the icon bar. Applies the next time the icon bar opens. |
+| Show names in icon bar | on / off | Adds the app name under each icon. Hovering an icon always shows its name. |
 
 ### Permissions
 

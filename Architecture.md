@@ -23,7 +23,7 @@ click / shortcut  ->  icon bar (last, filtered to off-bar)  ->  show() -> mirror
 ```
 
 - `last` is the latest inventory; the menu and the icon bar read it and never walk Accessibility on the main thread.
-- Defaults (`UserDefaults`): `hidden`, `autoRehideSeconds`, `iconStyle` (`app` or `real`), `iconBarNames`, `firstRunHintShown`, `clickModes` (display name → `cycle` / `toggle` / `bar`), `alwaysHidden`, `knownApps`, `newApps`, `hoverReveal`, `clickEmptyBar`, plus the shortcut settings.
+- Defaults (`UserDefaults`): `hidden`, `autoRehideSeconds`, `iconStyle` (`app` or `real`), `iconBarNames`, `iconBarSize` (points, default 24), `firstRunHintShown`, `clickModes` (display name → `cycle` / `toggle` / `bar`), `alwaysHidden`, `knownApps`, `newApps`, `hoverReveal`, `clickEmptyBar`, plus the shortcut settings.
 - It is an accessory app (`LSUIElement`): no Dock icon, no main window.
 
 See [How it works](How-it-works) for the behavior behind each step.
