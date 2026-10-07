@@ -30,6 +30,12 @@ Nothing is left of the icon yet. **⌘-drag the SmartHiddenBar icon to the right
 - Apple's own items (Control Center, Wi-Fi, clock) can't be hidden.
 - Only items **left** of the icon hide.
 
+## A menu bar app never shows
+
+macOS keeps it off the bar: System Settings → Menu Bar → **Allow in the Menu Bar** is off for that app. It stays hidden even with SmartHiddenBar quit, and the log says `<app> kept off the bar by macOS`. Turn it on there and relaunch the app. Its menu is still reachable from the icon bar and the **Apps** menu meanwhile.
+
+The app must also be in `/Applications`: macOS matches the allow-list only for apps installed there.
+
 ## Real icons don't show
 
 Screen Recording isn't granted (Settings shows "Screen Recording isn't granted, so app icons are shown") or macOS's monthly re-ask was declined. See [Permissions](Permissions#screen-recording).

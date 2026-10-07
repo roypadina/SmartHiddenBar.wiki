@@ -52,6 +52,8 @@ Things the code works around:
 - Assessment mode blocks Notification Center even when `com.apple.notificationcenterui` is allowed, so a click on the clock (`com.apple.menuextra.clock`, found by AX hit test) releases the allow-list until Notification Center has no on-screen window.
 - There are **no per-item status windows**: the bar is one "Menubar" window, so icons are cropped from a display capture and include the bar's wallpaper tint.
 - Hidden items are **parked** near (0, screen bottom), not removed; Accessibility keeps reporting items at their old frames while they are hidden.
+- The allow-list matches a bundle id only for an app in `/Applications` (via LaunchServices); a copy elsewhere is never "allowed". A new item created under the list is placed by the next list that includes it, within about a second.
+- Apps switched off in System Settings → Menu Bar → "Allow in the Menu Bar" are parked by MenuBarAgent at creation, whatever the allow-list says.
 - Menu item images are **hidden by default**, so mirrored rows set image visibility explicitly.
 - Closed status menus stay in the AX tree at size 0×0, so "open" means "has a size".
 - A menu press blocks until the menu closes, so Accessibility messaging timeouts are shortened.
