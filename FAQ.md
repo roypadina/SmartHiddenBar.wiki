@@ -14,7 +14,7 @@ macOS blocks Notification Center while the hiding allow-list is active, even if 
 
 ## Does quitting restore my menu bar?
 
-Yes. The hiding lasts only while the app holds the allow-list. Quit, crash or **Show items** and the full bar comes back.
+Yes. The hiding lasts only while the app holds the allow-list. Quit, crash, **Disable SmartHiddenBar** or **Show items** and the full bar comes back.
 
 ## Is it safe? Does it phone home?
 

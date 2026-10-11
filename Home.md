@@ -24,7 +24,7 @@ brew install --cask roypadina/tap/smarthiddenbar
 2. Open it. Grant **Accessibility** when macOS asks (System Settings → Privacy & Security → Accessibility). See [Permissions](Permissions).
 3. First run: **⌘-drag** the SmartHiddenBar icon to the right of the items you want hidden. Everything left of it hides.
 4. **Click** the icon to hide or show them (the click mode is set per display in Settings). **⌥-click** or the icon bar shortcut (default ⌃⌥B) opens the icon bar with everything currently off the bar.
-5. **Right-click** the icon for Show/Hide, the Apps list, Settings and Quit.
+5. **Right-click** the icon for Show/Hide, Disable/Enable, the Apps list, Settings and Quit.
 
 ## What it does
 
