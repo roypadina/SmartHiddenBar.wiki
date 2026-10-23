@@ -17,6 +17,7 @@ brew install --cask roypadina/tap/smarthiddenbar
 - **[Building from source](Building-from-source)**: `build.sh`, signing, release zip, log path.
 - **[Architecture](Architecture)**: source files and what each one does.
 - **[Credits & Support](Credits-and-Support)**: Hidden Bar, license, Ko-fi.
+- **[Feature requests and contributing](Feature-requests-and-contributing)**: how to ask, supporters first, PR rules.
 
 ## Quick start
 

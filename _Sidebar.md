@@ -10,6 +10,7 @@
 - [Building from source](Building-from-source)
 - [Architecture](Architecture)
 - [Credits & Support](Credits-and-Support)
+- [Feature requests and contributing](Feature-requests-and-contributing)
 
 ---
 
