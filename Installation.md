@@ -1,6 +1,10 @@
 # Installation
 
-> **Requires macOS 27.** The app declares `LSMinimumSystemVersion` 27.0 and relies on a private macOS 27 menu bar API.
+## Requirements
+
+macOS 27 or later · Apple Silicon only (macOS 27 does not run on Intel Macs)
+
+The app declares `LSMinimumSystemVersion` 27.0 and relies on a private macOS 27 menu bar API.
 
 ## Homebrew (recommended)
 
@@ -14,7 +18,7 @@ This puts **SmartHiddenBar.app** in `/Applications`. Keep it there: the app must
 
 SmartHiddenBar is **ad-hoc signed, not notarized**, so macOS may block the first launch. Either:
 
-- **right-click** SmartHiddenBar in `/Applications` → **Open**, then **Open Anyway** in System Settings → Privacy & Security, or
+- open System Settings → Privacy & Security, scroll down and click **Open Anyway** (right-click → Open no longer works on macOS 15+), or
 - clear the quarantine flag once:
 
 ```bash

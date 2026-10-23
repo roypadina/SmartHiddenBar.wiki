@@ -30,7 +30,7 @@ Releases are ad-hoc signed (no paid Apple Developer ID), so each build has a dif
 
 ## Why isn't it notarized?
 
-Notarization needs a paid Apple Developer ID. Until then the first launch needs right-click → Open, or `xattr -dr com.apple.quarantine`. See [Installation](Installation#first-launch-not-notarized). Prefer not to trust a binary? [Build from source](Building-from-source).
+Notarization needs a paid Apple Developer ID. Until then the first launch needs **Open Anyway** in System Settings → Privacy & Security, or `xattr -dr com.apple.quarantine`. See [Installation](Installation#first-launch-not-notarized). Prefer not to trust a binary? [Build from source](Building-from-source).
 
 ## Does it work on macOS 26 or earlier?
 

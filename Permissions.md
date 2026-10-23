@@ -34,4 +34,4 @@ Optional. Turn it on by choosing **Real menu bar icons** in Settings (macOS asks
 
 ## Not notarized
 
-The app is not notarized. The first launch needs right-click → **Open** and **Open Anyway** in System Settings → Privacy & Security, or `xattr -dr com.apple.quarantine "/Applications/SmartHiddenBar.app"`. See [Installation](Installation#first-launch-not-notarized).
+The app is not notarized. The first launch needs **Open Anyway** in System Settings → Privacy & Security, or `xattr -dr com.apple.quarantine "/Applications/SmartHiddenBar.app"`. See [Installation](Installation#first-launch-not-notarized).

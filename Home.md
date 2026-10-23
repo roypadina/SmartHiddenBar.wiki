@@ -36,7 +36,7 @@ brew install --cask roypadina/tap/smarthiddenbar
 
 ## Limits worth knowing
 
-- **macOS 27 only** (`LSMinimumSystemVersion` is 27.0). Hiding uses a **private API** that Apple can change in any update. If it is missing, the app says so and leaves everything visible.
+- **macOS 27 or later, Apple Silicon only** (`LSMinimumSystemVersion` is 27.0; macOS 27 does not run on Intel Macs). Hiding uses a **private API** that Apple can change in any update. If it is missing, the app says so and leaves everything visible.
 - Hiding is **per app, not per icon**.
 - Apple's own items (Control Center, Wi-Fi, clock) are never hidden.
 
