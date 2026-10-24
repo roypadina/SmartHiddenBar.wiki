@@ -12,7 +12,7 @@ If the app's own icon gets parked, it releases the allow-list on its own and log
 
 ## It stopped working after an update
 
-Accessibility was dropped because the ad-hoc signature changed. Toggle SmartHiddenBar off and on in System Settings → Privacy & Security → Accessibility, or:
+Accessibility was dropped (releases before 1.3.2 were ad-hoc signed, so the signature changed on every update). Toggle SmartHiddenBar off and on in System Settings → Privacy & Security → Accessibility, or:
 
 ```bash
 tccutil reset Accessibility com.roypadina.SmartHiddenBar

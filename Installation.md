@@ -16,7 +16,7 @@ This puts **SmartHiddenBar.app** in `/Applications`. Keep it there: the app must
 
 ## First launch (not notarized)
 
-SmartHiddenBar is **ad-hoc signed, not notarized**, so macOS may block the first launch. Either:
+SmartHiddenBar releases are **self-signed with a stable identity, so permissions survive updates (not notarized, so first launch still needs Open Anyway)**, so macOS may block the first launch. Either:
 
 - open System Settings → Privacy & Security, scroll down and click **Open Anyway** (right-click → Open no longer works on macOS 15+), or
 - clear the quarantine flag once:

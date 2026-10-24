@@ -26,7 +26,7 @@ To read other apps' menu bar items and menus, and to press them. Without it noth
 
 ## Why do I have to re-grant Accessibility after every update?
 
-Releases are ad-hoc signed (no paid Apple Developer ID), so each build has a different signature and macOS forgets the grant. See [Permissions](Permissions#after-an-update).
+Releases are self-signed with a stable identity, so permissions survive updates (not notarized, so first launch still needs Open Anyway), so the grant survives updates; releases before 1.3.2 were ad-hoc signed and lost it. See [Permissions](Permissions#after-an-update).
 
 ## Why isn't it notarized?
 

@@ -13,7 +13,7 @@ The app asks on launch. Grant it in System Settings → Privacy & Security → A
 
 ### After an update
 
-Release builds are **ad-hoc signed**, so the code signature changes with every build and macOS no longer matches the old grant. After each update, re-grant it:
+Releases are **self-signed with a stable identity, so permissions survive updates (not notarized, so first launch still needs Open Anyway)**, so the grant normally survives updates. If it is lost anyway (for example coming from 1.3.1 or older, which were ad-hoc signed), re-grant it:
 
 - toggle SmartHiddenBar **off and on** in the Accessibility list, or
 - reset it and grant again:
