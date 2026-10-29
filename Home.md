@@ -22,17 +22,17 @@ brew install --cask roypadina/tap/smarthiddenbar
 ## Quick start
 
 1. Install with the command above and move/keep the app in `/Applications`. It must run from there.
-2. Open it. Grant **Accessibility** when macOS asks (System Settings → Privacy & Security → Accessibility). See [Permissions](Permissions).
+2. Open it. The **Welcome** window explains the basics and asks for **Accessibility** (System Settings → Privacy & Security → Accessibility). See [Permissions](Permissions).
 3. First run: **⌘-drag** the SmartHiddenBar icon to the right of the items you want hidden. Everything left of it hides.
 4. **Click** the icon to hide or show them (the click mode is set per display in Settings). **⌥-click** or the icon bar shortcut (default ⌃⌥B) opens the icon bar with everything currently off the bar.
-5. **Right-click** the icon for Show/Hide, Disable/Enable, the Apps list, Settings and Quit.
+5. **Right-click** the icon for Show Items / Hide Items, Disable/Enable, Menu Bar Apps, Settings, About, Support and Quit.
 
 ## What it does
 
 - Hides every menu bar item left of its own icon. Click to toggle.
 - Icon bar: a row of icons under the SmartHiddenBar icon for everything currently off the bar. Click one to use its menu, hover for its name; icon size is adjustable.
 - Menu mirroring: a hidden item's menu pops up under SmartHiddenBar's icon, and your pick is replayed on the real menu.
-- Optional real menu bar icons (Screen Recording), auto-rehide, launch at login.
+- Optional real menu bar icons (Screen Recording), auto-rehide, Open at Login. A warning triangle on the icon tells you when it can't hide (no Accessibility, or hiding failed).
 - No network access, no analytics. It writes a log to `~/Library/Logs/SmartHiddenBar.log` and preferences to the defaults domain `com.roypadina.SmartHiddenBar`.
 
 ## Limits worth knowing

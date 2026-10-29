@@ -15,7 +15,7 @@ So hiding is **per app, not per icon**. The list is re-evaluated when apps launc
 
 Safety valves:
 
-- Quitting, **Disable SmartHiddenBar**, or **Show items**, releases the assertion and the full bar returns.
+- Quitting, **Disable SmartHiddenBar**, or **Show Items**, releases the assertion and the full bar returns.
 - If the app's own icon ends up parked or missing, it releases the allow-list rather than leave nothing to click.
 - If activation fails, it stays shown and stops retrying until you click again.
 - If the private API is missing, an alert says hiding isn't available on this macOS and everything stays visible. The approach cannot catch an Objective-C exception from a changed private API; it checks the classes and selectors up front.

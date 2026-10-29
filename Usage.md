@@ -8,7 +8,7 @@
 | **⌥-click** or the **icon bar shortcut** | Open the icon bar: everything currently off the bar, under the SmartHiddenBar icon. Same action again closes it. |
 | **Click an icon in the icon bar** | That item's menu pops up under the SmartHiddenBar icon. Right-click does the same: over Accessibility, third-party menu bar items only offer a press. |
 | **Hover an icon in the icon bar** | Its app name (and the item's label, if it has one) after about 0.2 s. |
-| **Right-click** (or **⌃-click**) | Menu: Show/Hide items · Disable/Enable SmartHiddenBar · Apps ▸ · Settings… · Quit. |
+| **Right-click** (or **⌃-click**) | Menu: Show Items / Hide Items · Disable/Enable SmartHiddenBar · Menu Bar Apps ▸ · Settings… · About · Support · Quit SmartHiddenBar. |
 | **Right-click empty space in the icon bar** | The same menu. |
 | **Hover empty menu bar space** (optional) | After about 0.3 s, items show; they hide again when the pointer leaves the bar. |
 | **Click empty menu bar space** (optional) | Show / hide. Clicks between two icons don't count: the bar must be empty 20 pt either side. |
@@ -20,7 +20,7 @@ Five global shortcuts are recordable in Settings:
 |---|---|---|
 | Show/hide items | off | Toggles hiding. |
 | Icon bar | ⌃⌥B | Opens/closes the icon bar. Works even when macOS hides our own icon. |
-| List apps | off | Pops up the Apps menu under the icon. |
+| List apps | off | Pops up the Menu Bar Apps menu under the icon. |
 | Settings | off | Opens Settings. |
 | Quit | off | Quits. |
 
@@ -31,10 +31,10 @@ The icon bar closes on **Esc** or any click outside it. Esc is observed, not con
 ### The right-click menu
 
 - **Grant Accessibility…** appears first if Accessibility is not granted.
-- **Show items / Hide items** (not shown while disabled).
+- **Show Items / Hide Items** (not shown while disabled).
 - **Disable SmartHiddenBar / Enable SmartHiddenBar**. Disabled hides nothing at all, always-hidden apps included, as if the app had quit. The icon dims, any click on it opens this menu, and the show/hide shortcut, hover and empty-space click do nothing. The state survives a relaunch. Enable brings back the previous show/hide state.
-- **Apps ▸**: every third-party menu bar app, icon + name, alphabetical. Pick one and its menu is mirrored under the icon.
-- **Settings…**, **Quit**.
+- **Menu Bar Apps ▸**: every third-party menu bar app, icon + name, alphabetical. Pick one and its menu is mirrored under the icon.
+- **Settings…**, then **About SmartHiddenBar**, **Support on Ko-fi** and **Quit SmartHiddenBar**.
 
 ### Menu mirroring
 
@@ -42,17 +42,20 @@ Choosing a hidden item opens its real menu, copies it, closes it, and pops the c
 
 ## Settings reference
 
-Open from the right-click menu (**Settings…**). Window title: "SmartHiddenBar Settings".
+Open from the right-click menu (**Settings…**, ⌘, while the app is active), or by opening SmartHiddenBar again from Finder or Raycast. Window title: "SmartHiddenBar Settings". While it is open the app shows in the Dock and Cmd-Tab with a small menu bar (About, Settings…, Close, Quit). Sections, in order: General, Click, Shortcuts, Icon Bar, Permissions, Always Hidden, About. Permissions moves to the top while Accessibility is missing.
 
 ### General
 
 | Control | Options | Effect |
 |---|---|---|
-| Launch at login | on / off | Registers the app as a login item. If macOS needs approval, an **Open Login Items** button appears. |
+| Open at Login | on / off | Registers the app as a login item. If macOS needs approval, an **Allow in Login Items…** button appears. |
 | Auto-rehide after | Never, 5 s, 10 s, 30 s, 60 s, When the pointer leaves the menu bar | After you show items, hide them again after the delay, or as soon as the pointer has been in the menu bar and left it (never while a menu or the icon bar is open). |
 | Show items when hovering empty menu bar space | on / off | See the table above. |
 | Click empty menu bar space to show / hide | on / off | See the table above. |
-| Shortcuts | recordable | The five shortcuts above. |
+
+### Shortcuts
+
+The five shortcuts above. Esc cancels recording, Delete turns a shortcut off. **List apps** is the keyboard route to a menu bar app.
 
 ### Click
 
@@ -65,7 +68,7 @@ One picker per display (by display name): **Show → icon bar → hide**, **Show
 | New menu bar apps | Show normally / Always hide | Always hide: an app SmartHiddenBar has never seen goes straight onto the list below. The first run only records what's already there. |
 | One switch per menu bar app | on / off | On: the app stays off the bar even while items are shown. Reach it from the icon bar. |
 
-### Hidden items
+### Icon Bar
 
 | Control | Options | Effect |
 |---|---|---|
@@ -75,14 +78,14 @@ One picker per display (by display name): **Show → icon bar → hide**, **Show
 
 ### Permissions
 
-Shows Accessibility and Screen Recording as granted (✓) or not (✗), with a button to open the right System Settings pane (Screen Recording shows **Request** the first time). The state refreshes when the app becomes active again, for example when you return from System Settings. See [Permissions](Permissions).
+Shows Accessibility and Screen Recording as **Granted** or **Not granted**, with a footer on why Accessibility is required and a button to open the right System Settings pane (Screen Recording shows **Request** the first time). The state refreshes when the app becomes active again, for example when you return from System Settings. See [Permissions](Permissions).
 
 ### About
 
-Version, repo link, **Reveal log** (shows `~/Library/Logs/SmartHiddenBar.log` in Finder), license note.
+Version, repo link, **Welcome Guide…** (reopens the Welcome window), **Reveal log** (shows `~/Library/Logs/SmartHiddenBar.log` in Finder), license note.
 
 ## Tips
 
 - Items right of the SmartHiddenBar icon stay visible; items left of it hide. Move the icon with ⌘-drag.
 - Hiding is per app. See [FAQ](FAQ#hiding-is-per-app-not-per-icon).
-- Quitting the app or **Disable SmartHiddenBar** restores the full bar. "Show items" does too (except always-hidden apps), until auto-rehide hides it again.
+- Quitting the app or **Disable SmartHiddenBar** restores the full bar. "Show Items" does too (except always-hidden apps), until auto-rehide hides it again.

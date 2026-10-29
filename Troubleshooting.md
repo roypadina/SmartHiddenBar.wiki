@@ -4,9 +4,10 @@ Log: `~/Library/Logs/SmartHiddenBar.log` (Settings → About → **Reveal log**)
 
 ## The SmartHiddenBar icon is hidden or missing
 
-- **Not running from `/Applications`.** The allow-list can't match another copy and hides its icon. The app shows "Move SmartHiddenBar to /Applications and open it from there." and quits. Move it to `/Applications` and open that copy. Quit any other copy first.
+- **Not running from `/Applications`.** The allow-list can't match another copy and hides its icon. The app says "SmartHiddenBar must run from Applications", offers **Show in Finder** and quits. Move it to `/Applications` and open that copy. Quit any other copy first.
 - **No room on the bar.** macOS keeps items off the bar when it is full or behind the notch. Quit or hide other apps' items, or reduce the number of items.
-- **Accessibility not granted.** Without it the icon still appears, but nothing is read or hidden. See below.
+- **Accessibility not granted.** Without it the icon still appears (as a warning triangle), but nothing is read or hidden. See below.
+- **Lost the icon entirely?** Open SmartHiddenBar again from Finder or Raycast: it shows Settings.
 
 If the app's own icon gets parked, it releases the allow-list on its own and logs `own item … released`.
 
@@ -22,7 +23,7 @@ Then grant it again. See [Permissions](Permissions#after-an-update).
 
 ## Nothing hides on first run
 
-Nothing is left of the icon yet. **⌘-drag the SmartHiddenBar icon to the right** of the items you want hidden. Everything left of it hides on the next refresh.
+A warning triangle on the icon means Accessibility isn't granted or hiding failed; click it for **Grant Accessibility…** or to retry. Otherwise nothing is left of the icon yet. **⌘-drag the SmartHiddenBar icon to the right** of the items you want hidden. Everything left of it hides on the next refresh.
 
 ## Items I expect are not hidden
 

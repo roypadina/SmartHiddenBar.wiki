@@ -9,7 +9,7 @@ SmartHiddenBar has no network access and no analytics.
 
 ## Accessibility
 
-The app asks on launch. Grant it in System Settings → Privacy & Security → Accessibility. If it is missing, the right-click menu shows **Grant Accessibility…** and the Settings window shows a ✗.
+The Welcome window asks on first launch. Grant it in System Settings → Privacy & Security → Accessibility. If it is missing, the menu bar icon is a warning triangle (tooltip says what to do), the right-click menu starts with **Grant Accessibility…** and Settings → Permissions says **Not granted** and why it is needed; Permissions moves to the top of Settings until it is granted.
 
 ### After an update
 

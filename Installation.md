@@ -12,7 +12,7 @@ The app declares `LSMinimumSystemVersion` 27.0 and relies on a private macOS 27 
 brew install --cask roypadina/tap/smarthiddenbar
 ```
 
-This puts **SmartHiddenBar.app** in `/Applications`. Keep it there: the app must run from `/Applications` (see [How it works](How-it-works#why-it-must-run-from-applications)). If you run another copy, it shows "Move SmartHiddenBar to /Applications and open it from there." and quits.
+This puts **SmartHiddenBar.app** in `/Applications`. Keep it there: the app must run from `/Applications` (see [How it works](How-it-works#why-it-must-run-from-applications)). If you run another copy, it says "SmartHiddenBar must run from Applications", offers **Show in Finder** and quits.
 
 ## First launch (not notarized)
 
@@ -25,11 +25,13 @@ SmartHiddenBar releases are **self-signed with a stable identity, so permissions
 xattr -dr com.apple.quarantine "/Applications/SmartHiddenBar.app"
 ```
 
-Then grant **Accessibility** (required). See [Permissions](Permissions).
+Then grant **Accessibility** (required): the Welcome window asks for it. See [Permissions](Permissions).
 
 ## First run
 
-Nothing sits left of the icon yet, so nothing hides. The app shows a one-time hint: **⌘-drag the SmartHiddenBar icon to the right**; everything left of it hides.
+A **Welcome** window opens on first launch (and once after updating to 1.4.0). It explains why the app exists, how to hide and reach items, why it needs Accessibility, and asks for it; reopen it from Settings → About → **Welcome Guide…**. Nothing sits left of the icon yet, so nothing hides: **⌘-drag the SmartHiddenBar icon to the right**; everything left of it hides.
+
+Opening SmartHiddenBar again from Finder or Raycast shows Settings, so you can get in even when macOS has dropped its icon from the menu bar. While Settings, About or Welcome is open it also shows in the Dock and Cmd-Tab.
 
 ## Upgrade
 
@@ -37,7 +39,7 @@ Nothing sits left of the icon yet, so nothing hides. The app shows a one-time hi
 brew upgrade --cask smarthiddenbar
 ```
 
-**Re-grant Accessibility after every update.** Release builds are ad-hoc signed, so the signature changes with each build and macOS drops the grant. Toggle SmartHiddenBar off and on in Accessibility, or run:
+Releases since 1.3.2 share one stable signature, so the Accessibility grant survives updates. If it is lost anyway (coming from 1.3.1 or older), toggle SmartHiddenBar off and on in Accessibility, or run:
 
 ```bash
 tccutil reset Accessibility com.roypadina.SmartHiddenBar
