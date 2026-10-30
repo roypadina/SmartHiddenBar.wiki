@@ -25,7 +25,7 @@ click / shortcut  ->  icon bar (last, filtered to off-bar)  ->  show() -> mirror
 
 - Left/right of the icon is decided only on a read during which our icon stood still: other apps' AX frames trail a re-layout, so a read right after items appear, vanish or resize would mix old and new positions.
 - `last` is the latest inventory; the menu and the icon bar read it and never walk Accessibility on the main thread.
-- Defaults (`UserDefaults`): `hidden`, `autoRehideSeconds`, `iconStyle` (`app` or `real`), `iconBarNames`, `iconBarSize` (points, default 24), `didShowWelcome`, `clickModes` (display name → `cycle` / `toggle` / `bar`), `alwaysHidden`, `knownApps`, `newApps`, `hoverReveal`, `clickEmptyBar`, plus the shortcut settings.
+- Defaults (`UserDefaults`): `hidden`, `autoRehideSeconds`, `iconStyle` (`app` or `real`), `iconBarNames`, `iconBarSize` (points, default 24), `didShowWelcome`, `clickModes` (display name → `cycle` / `toggle` / `bar`), `alwaysHidden`, `knownApps`, `newApps`, `splitApps` (`show` / `hide`), `hoverReveal`, `clickEmptyBar`, plus the shortcut settings.
 - It is an accessory app (`LSUIElement`): no Dock icon, except while Settings, About or Welcome is open. Opening it again shows Settings.
 
 See [How it works](How-it-works) for the behavior behind each step.

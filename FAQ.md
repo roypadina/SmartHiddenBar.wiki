@@ -2,7 +2,14 @@
 
 ## Hiding is per app, not per icon
 
-Yes. The macOS 27 allow-list works on bundle ids, not individual items. An app with several items hides or shows them together. See [How it works](How-it-works#hiding-the-allow-list).
+Yes. The macOS 27 allow-list works on bundle ids, not individual items. An app with several items (iStat Menus, for example) hides or shows them together. See [How it works](How-it-works#hiding-the-allow-list).
+
+If an app has items on **both sides** of the SmartHiddenBar icon, Settings → General → **Apps on both sides of the icon** decides what happens while items are hidden:
+
+- **Show** (default): all of that app's items stay visible.
+- **Hide**: all of them hide, including the ones right of the icon.
+
+To keep some of an app's items and hide others, there is no way: ⌘-drag all of its items to one side of the icon instead.
 
 ## What does "Always hidden" mean?
 
@@ -42,7 +49,7 @@ No. Apple's own items are always allowed.
 
 ## Can it hide one icon of an app and keep another?
 
-No (per app).
+No. macOS 27 offers no per-item call to other apps: the restriction API takes app ids only, and listing other apps' individual items needs an Apple-only entitlement. The older trick of a very wide separator item pushing items off the bar doesn't work either: MenuBarAgent drops an oversized item instead of letting it push others. Choose what a split app does with **Apps on both sides of the icon** (above).
 
 ## Why does the Screen Recording prompt keep coming back?
 

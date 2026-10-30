@@ -52,6 +52,7 @@ Open from the right-click menu (**Settings…**, ⌘, while the app is active), 
 | Auto-rehide after | Never, 5 s, 10 s, 30 s, 60 s, When the pointer leaves the menu bar | After you show items, hide them again after the delay, or as soon as the pointer has been in the menu bar and left it (never while a menu or the icon bar is open). |
 | Show items when hovering empty menu bar space | on / off | See the table above. |
 | Click empty menu bar space to show / hide | on / off | See the table above. |
+| Apps on both sides of the icon | Show / Hide | An app with items left **and** right of the icon can only hide or show as a whole (macOS hides per app). Show keeps all its items while hidden; Hide hides all of them. |
 
 ### Shortcuts
 
@@ -87,5 +88,5 @@ Version, repo link, **Welcome Guide…** (reopens the Welcome window), **Reveal 
 ## Tips
 
 - Items right of the SmartHiddenBar icon stay visible; items left of it hide. Move the icon with ⌘-drag.
-- Hiding is per app. See [FAQ](FAQ#hiding-is-per-app-not-per-icon).
+- Hiding is per app: an app's items hide or show together. Keep all of an app's items on one side of the icon, or pick Show / Hide under **Apps on both sides of the icon**. See [FAQ](FAQ#hiding-is-per-app-not-per-icon).
 - Quitting the app or **Disable SmartHiddenBar** restores the full bar. "Show Items" does too (except always-hidden apps), until auto-rehide hides it again.

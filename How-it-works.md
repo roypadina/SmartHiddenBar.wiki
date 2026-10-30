@@ -11,6 +11,8 @@ SmartHiddenBar builds the allow-list from where each app's item sits relative to
 - **allowed**: SmartHiddenBar itself, the system owners (`com.apple.MenuBarAgent`, `com.apple.controlcenter`, `com.apple.systemuiserver`), every app with an item **right of** the icon's midpoint, and parked apps never seen left of the icon;
 - **denied (hidden)**: every app with an item left of the icon.
 
+An app with items on both sides is allowed by default; with **Apps on both sides of the icon = Hide** (`splitApps`) it is denied.
+
 So hiding is **per app, not per icon**. The list is re-evaluated when apps launch or quit, after wake or a display change, and by a 5 second poll (which also catches items an already-running app adds).
 
 Safety valves:
