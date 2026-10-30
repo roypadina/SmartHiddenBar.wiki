@@ -37,6 +37,11 @@ macOS keeps it off the bar: System Settings → Menu Bar → **Allow in the Menu
 
 The app must also be in `/Applications`: macOS matches the allow-list only for apps installed there.
 
+## An app right of the icon hides anyway
+
+- **It runs from outside `/Applications`.** While hiding, macOS shows an allowed app only if its running copy is inside `/Applications` (a helper inside an app there is fine) and LaunchServices points to that same copy. Anything else (e.g. `~/Library/Application Support/...`, or a second copy LaunchServices prefers) hides while SmartHiddenBar hides, wherever it sits. The log names it once: `<app> can't stay on the bar while hiding ... (runs from <path>, LaunchServices: <path>)`. Fix it in that app's install; its menu stays reachable from the icon bar meanwhile.
+- **Older versions (before 1.4.1):** when such an app's items left the bar, the icon moved, and apps between the icon and those items could be hidden too. 1.4.1 waits for the bar to stand still before deciding; `own item kept moving during the read, list unchanged` in the log means it skipped a read while items kept resizing.
+
 ## Real icons don't show
 
 Screen Recording isn't granted (Settings shows "Screen Recording isn't granted, so app icons are shown") or macOS's monthly re-ask was declined. See [Permissions](Permissions#screen-recording).

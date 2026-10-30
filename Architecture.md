@@ -18,11 +18,12 @@ One small Swift target, no dependencies beyond system frameworks (AppKit, SwiftU
 
 ```
 5 s poll / app launch / quit  ->  refreshHide()
-   background: extras() (AX walk) + ownFrame()
+   background: settledRead(extras, ownFrame): own frame sampled 0.5 s before + during the AX walk; moved = retry (3x, 0.3 s)
    main: last = inventory,  applyHide() -> allow-list -> restrictMenuBar()
 click / shortcut  ->  icon bar (last, filtered to off-bar)  ->  show() -> mirror() -> pick()
 ```
 
+- Left/right of the icon is decided only on a read during which our icon stood still: other apps' AX frames trail a re-layout, so a read right after items appear, vanish or resize would mix old and new positions.
 - `last` is the latest inventory; the menu and the icon bar read it and never walk Accessibility on the main thread.
 - Defaults (`UserDefaults`): `hidden`, `autoRehideSeconds`, `iconStyle` (`app` or `real`), `iconBarNames`, `iconBarSize` (points, default 24), `didShowWelcome`, `clickModes` (display name → `cycle` / `toggle` / `bar`), `alwaysHidden`, `knownApps`, `newApps`, `hoverReveal`, `clickEmptyBar`, plus the shortcut settings.
 - It is an accessory app (`LSUIElement`): no Dock icon, except while Settings, About or Welcome is open. Opening it again shows Settings.
