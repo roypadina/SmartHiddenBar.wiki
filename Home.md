@@ -33,7 +33,7 @@ brew install --cask roypadina/tap/smarthiddenbar
 - Icon bar: a row of icons under the SmartHiddenBar icon for everything currently off the bar. Click one to use its menu, hover for its name; icon size is adjustable.
 - Menu mirroring: a hidden item's menu pops up under SmartHiddenBar's icon, and your pick is replayed on the real menu.
 - Optional real menu bar icons (Screen Recording), auto-rehide, Open at Login. A warning triangle on the icon tells you when it can't hide (no Accessibility, or hiding failed).
-- No network access, no analytics. It writes a log to `~/Library/Logs/SmartHiddenBar.log` and preferences to the defaults domain `com.roypadina.SmartHiddenBar`.
+- No analytics, and no network access except the opt-in update check. It writes a log to `~/Library/Logs/SmartHiddenBar.log` and preferences to the defaults domain `com.roypadina.SmartHiddenBar`.
 
 ## Limits worth knowing
 

@@ -22,14 +22,14 @@ cd SmartHiddenBar
 | Command | Result |
 |---|---|
 | `./build.sh` | Build, sign, install to `/Applications`. |
-| `RELEASE=1 ./build.sh` | Ad-hoc signed `build/SmartHiddenBar.zip` (for GitHub Releases and the cask), prints its SHA-256. No install. |
+| `RELEASE=1 ./build.sh` | `build/SmartHiddenBar.zip` (for GitHub Releases and the cask), signed with the stable identity when it is in the keychain (ad-hoc otherwise), prints its SHA-256; plus `build/appcast.xml` (the Sparkle feed, uploaded with the zip) when the Sparkle key matching `SUPublicEDKey` is in the keychain. No install. |
 | `CI=1 ./build.sh` | Ad-hoc compile check. No install. |
 
 ## Signing identities
 
 - Local builds use the code-signing identity named **"KeyLayoutSwitcher Dev"** if it exists in your keychain. A stable identity keeps the Accessibility grant across rebuilds.
 - If it is missing, the script falls back to **ad-hoc** (`-`), which changes the signature every build and re-prompts for Accessibility. To use your own identity, change `ID` in `build.sh`.
-- `RELEASE=1` and `CI=1` always sign ad-hoc.
+- `CI=1` always signs ad-hoc; `RELEASE=1` signs with the stable identity when present, ad-hoc only as a fallback.
 
 ## Run, log and reset
 

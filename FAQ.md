@@ -25,7 +25,7 @@ Yes. The hiding lasts only while the app holds the allow-list. Quit, crash, **Di
 
 ## Is it safe? Does it phone home?
 
-Open source (MIT). No network access, no analytics, no accounts. It writes a log and preferences locally. It does use a **private macOS API**, so a macOS update can break hiding; the app then leaves everything visible.
+Open source (MIT). No analytics, no accounts, and no network access except the update check, which runs only if you allow it when asked. It writes a log and preferences locally. It does use a **private macOS API**, so a macOS update can break hiding; the app then leaves everything visible.
 
 ## Why does it need Accessibility?
 
@@ -33,7 +33,7 @@ To read other apps' menu bar items and menus, and to press them. Without it noth
 
 ## Why do I have to re-grant Accessibility after every update?
 
-Releases are self-signed with a stable identity, so permissions survive updates (not notarized, so first launch still needs Open Anyway), so the grant survives updates; releases before 1.3.2 were ad-hoc signed and lost it. See [Permissions](Permissions#after-an-update).
+Releases are self-signed with a stable identity, so permissions survive updates (not notarized, so first launch still needs Open Anyway); releases before 1.3.2 were ad-hoc signed and lost it. See [Permissions](Permissions#after-an-update).
 
 ## Why isn't it notarized?
 

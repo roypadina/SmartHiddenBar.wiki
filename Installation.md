@@ -35,6 +35,8 @@ Opening SmartHiddenBar again from Finder or Raycast shows Settings, so you can g
 
 ## Upgrade
 
+SmartHiddenBar 1.6.0 and later ask once whether to check for updates automatically; with your yes they check once a day and ask before installing a new version. Check by hand with **Check for Updates…** in the right-click menu (it reads **Install Update X.Y.Z…** once one is found), the About window or Settings → About. An update installed this way needs no `xattr` step, and the Accessibility grant survives it.
+
 ```bash
 brew upgrade --cask smarthiddenbar
 ```

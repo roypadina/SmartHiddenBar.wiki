@@ -5,7 +5,7 @@
 | **Accessibility** | Required | Listing every app's menu bar items (`AXExtrasMenuBar`), reading and pressing their menus, finding its own icon's position. Without it nothing is hidden. |
 | **Screen Recording** | Optional | Only for **Real menu bar icons** in Settings: a screenshot of the menu bar strip is cropped into per-item icons. |
 
-SmartHiddenBar has no network access and no analytics.
+SmartHiddenBar has no analytics, and no network access except the update check: update checks run only if you allow them when asked (it then downloads the release feed from GitHub once a day, sending nothing about you).
 
 ## Accessibility
 
@@ -13,7 +13,7 @@ The Welcome window asks on first launch. Grant it in System Settings → Privacy
 
 ### After an update
 
-Releases are **self-signed with a stable identity, so permissions survive updates (not notarized, so first launch still needs Open Anyway)**, so the grant normally survives updates. If it is lost anyway (for example coming from 1.3.1 or older, which were ad-hoc signed), re-grant it:
+Releases are **self-signed with a stable identity, so permissions survive updates (not notarized, so first launch still needs Open Anyway)**. If it is lost anyway (for example coming from 1.3.1 or older, which were ad-hoc signed), re-grant it:
 
 - toggle SmartHiddenBar **off and on** in the Accessibility list, or
 - reset it and grant again:
