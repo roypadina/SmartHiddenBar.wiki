@@ -8,7 +8,7 @@ macOS 27's `MenuBarAgent` has a private "assessment mode" in `MenuBarClientCore`
 
 SmartHiddenBar builds the allow-list from where each app's item sits relative to its own icon:
 
-- **allowed**: SmartHiddenBar itself, the system owners (`com.apple.MenuBarAgent`, `com.apple.controlcenter`, `com.apple.systemuiserver`), every app with an item **right of** the icon's midpoint, parked apps never seen left of the icon, and every menu bar app seen before (running or not) that was never seen left of it — an icon created while its app is off the list doesn't show up in Accessibility, so a quit-and-reopened app would otherwise never come back;
+- **allowed**: SmartHiddenBar itself, the system owners (`com.apple.MenuBarAgent`, `com.apple.controlcenter`, `com.apple.systemuiserver`), every app with an item **right of** the icon's midpoint, parked apps never seen left of the icon, and every menu bar app seen before (running or not) that was never seen left of it — an icon created while its app is off the list doesn't show up in Accessibility, so a quit-and-reopened app would otherwise never come back (an app that sat left of the icon in an earlier run can show for a few seconds after it opens, until the next read hides it);
 - **denied (hidden)**: every app with an item left of the icon.
 
 An app with items on both sides is allowed by default; with **Apps on both sides of the icon = Hide** (`splitApps`) it is denied.
