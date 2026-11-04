@@ -8,7 +8,7 @@ macOS 27's `MenuBarAgent` has a private "assessment mode" in `MenuBarClientCore`
 
 SmartHiddenBar builds the allow-list from where each app's item sits relative to its own icon:
 
-- **allowed**: SmartHiddenBar itself, the system owners (`com.apple.MenuBarAgent`, `com.apple.controlcenter`, `com.apple.systemuiserver`), every app with an item **right of** the icon's midpoint, and parked apps never seen left of the icon;
+- **allowed**: SmartHiddenBar itself, the system owners (`com.apple.MenuBarAgent`, `com.apple.controlcenter`, `com.apple.systemuiserver`), every app with an item **right of** the icon's midpoint, parked apps never seen left of the icon, and every menu bar app seen before (running or not) that was never seen left of it — an icon created while its app is off the list doesn't show up in Accessibility, so a quit-and-reopened app would otherwise never come back;
 - **denied (hidden)**: every app with an item left of the icon.
 
 An app with items on both sides is allowed by default; with **Apps on both sides of the icon = Hide** (`splitApps`) it is denied.
@@ -54,7 +54,7 @@ Things the code works around:
 - Assessment mode blocks Notification Center even when `com.apple.notificationcenterui` is allowed, so a click on the clock (`com.apple.menuextra.clock`, found by AX hit test) releases the allow-list until Notification Center has no on-screen window.
 - There are **no per-item status windows**: the bar is one "Menubar" window, so icons are cropped from a display capture and include the bar's wallpaper tint.
 - Hidden items are **parked** near (0, screen bottom), not removed; Accessibility keeps reporting items at their old frames while they are hidden.
-- The allow-list matches a bundle id only for an app in `/Applications` (via LaunchServices); a copy elsewhere is never "allowed". A new item created under the list is placed by the next list that includes it, within about a second.
+- The allow-list matches a bundle id only for an app in `/Applications` (via LaunchServices); a copy elsewhere is never "allowed". A new item created under the list is placed by the next list that includes it, within about a second; until then Accessibility doesn't list it at all, which is why apps seen before are allowed ahead of time (1.6.1).
 - Apps switched off in System Settings → Menu Bar → "Allow in the Menu Bar" are parked by MenuBarAgent at creation, whatever the allow-list says.
 - Menu item images are **hidden by default**, so mirrored rows set image visibility explicitly.
 - Closed status menus stay in the AX tree at size 0×0, so "open" means "has a size".
