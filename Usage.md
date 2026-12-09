@@ -34,7 +34,11 @@ The icon bar closes on **Esc** or any click outside it. Esc is observed, not con
 - **Show Items / Hide Items** (not shown while disabled).
 - **Disable SmartHiddenBar / Enable SmartHiddenBar**. Disabled hides nothing at all, always-hidden apps included, as if the app had quit. The icon dims, any click on it opens this menu, and the show/hide shortcut, hover and empty-space click do nothing. The state survives a relaunch. Enable brings back the previous show/hide state.
 - **Menu Bar Apps ▸**: every third-party menu bar app, icon + name, alphabetical. Pick one and its menu is mirrored under the icon.
-- **Settings…**, then **About SmartHiddenBar**, **Support on Ko-fi** and **Quit SmartHiddenBar**.
+- **Settings…**, then **About SmartHiddenBar**, **SmartHiddenBar Guide**, **What's New in SmartHiddenBar** (once an update brought new features; marked New until you open it), **Support on Ko-fi** and **Quit SmartHiddenBar**.
+
+### Guide and What's New
+
+**SmartHiddenBar Guide** opens a short paged tour: hiding items, the click modes, the icon bar, Menu Bar Apps, Always Hidden, auto-rehide and what to do when the icon goes missing. It opens once by itself on a fresh install, after the Welcome window; open it any time from the right-click menu, About or Settings › General. After an update with new features, a short **What's New** window shows them once; a launch at login opens nothing and the right-click menu marks the item New instead. **Skip**, Esc or ⌘W closes either on any page.
 
 ### Menu mirroring
 
@@ -52,6 +56,8 @@ Open from the right-click menu (**Settings…**, ⌘, while the app is active), 
 | Auto-rehide after | Never, 5 s, 10 s, 30 s, 60 s, When the pointer leaves the menu bar | After you show items, hide them again after the delay, or as soon as the pointer has been in the menu bar and left it (never while a menu or the icon bar is open). |
 | Show items when hovering empty menu bar space | on / off | See the table above. |
 | Click empty menu bar space to show / hide | on / off | See the table above. |
+| Show What's New after updates | on (default) / off | Off: nothing opens after updates; What's New stays in the right-click menu. |
+| SmartHiddenBar Guide | button | Opens the guide. |
 | Apps on both sides of the icon | Show / Hide | An app with items left **and** right of the icon can only hide or show as a whole (macOS hides per app). Show keeps all its items while hidden; Hide hides all of them. |
 
 ### Shortcuts
