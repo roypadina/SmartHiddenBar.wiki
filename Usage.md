@@ -56,7 +56,6 @@ Open from the right-click menu (**Settings…**, ⌘, while the app is active), 
 | Auto-rehide after | Never, 5 s, 10 s, 30 s, 60 s, When the pointer leaves the menu bar | After you show items, hide them again after the delay, or as soon as the pointer has been in the menu bar and left it (never while a menu or the icon bar is open). |
 | Show items when hovering empty menu bar space | on / off | See the table above. |
 | Click empty menu bar space to show / hide | on / off | See the table above. |
-| Show What's New after updates | on (default) / off | Off: nothing opens after updates; What's New stays in the right-click menu. |
 | SmartHiddenBar Guide | button | Opens the guide. |
 | Apps on both sides of the icon | Show / Hide | An app with items left **and** right of the icon can only hide or show as a whole (macOS hides per app). Show keeps all its items while hidden; Hide hides all of them. |
 
