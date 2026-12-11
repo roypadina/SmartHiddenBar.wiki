@@ -5,7 +5,7 @@
 | **Accessibility** | Required | Listing every app's menu bar items (`AXExtrasMenuBar`), reading and pressing their menus, finding its own icon's position. Without it nothing is hidden. |
 | **Screen Recording** | Optional | Only for **Real menu bar icons** in Settings: a screenshot of the menu bar strip is cropped into per-item icons. |
 
-SmartHiddenBar has no analytics, and no network access except the update check: update checks run only if you allow them when asked (it then downloads the release feed from GitHub once a day, sending nothing about you).
+Network access: update checks run only if you allow them when asked (it then downloads the release feed from GitHub once a day, sending nothing about you). Release builds also send one anonymous usage report a day, which you can turn off in Settings → Usage Data, and the bug reports or feature requests you send from the app. What they hold: [README, Privacy](https://github.com/roypadina/SmartHiddenBar#privacy).
 
 ## Accessibility
 

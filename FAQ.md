@@ -25,7 +25,7 @@ Yes. The hiding lasts only while the app holds the allow-list. Quit, crash, **Di
 
 ## Is it safe? Does it phone home?
 
-Open source (MIT). No analytics, no accounts, and no network access except the update check, which runs only if you allow it when asked. It writes a log and preferences locally. It does use a **private macOS API**, so a macOS update can break hiding; the app then leaves everything visible.
+Open source (MIT), no accounts. The update check runs only if you allow it when asked. Release builds also send one anonymous usage report a day (app and macOS version, which settings are on, counts such as tidy-ups; never your apps' names) and the bug reports and feature requests you send from the app. Turn the usage data off in Settings → Usage Data; details in the [README](https://github.com/roypadina/SmartHiddenBar#privacy). It writes a log and preferences locally. It does use a **private macOS API**, so a macOS update can break hiding; the app then leaves everything visible.
 
 ## Why does it need Accessibility?
 
