@@ -71,7 +71,7 @@ One picker per display (by display name): **Show → icon bar → hide**, **Show
 
 | Control | Options | Effect |
 |---|---|---|
-| New menu bar apps | Show normally / Always hide | Always hide: an app SmartHiddenBar has never seen goes straight onto the list below. The first run only records what's already there. |
+| New menu bar apps | Shown / Hidden | Shown: an app SmartHiddenBar has never seen stays on the menu bar until you next hide items. Hidden: it hides like the other apps left of the icon. Neither puts it on the list below. The first run only records what's already there. |
 | One switch per menu bar app | on / off | On: the app stays off the bar even while items are shown. Reach it from the icon bar. |
 
 ### Icon Bar
