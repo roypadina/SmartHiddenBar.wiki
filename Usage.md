@@ -10,8 +10,8 @@
 | **Hover an icon in the icon bar** | Its app name (and the item's label, if it has one) after about 0.2 s. |
 | **Right-click** (or **⌃-click**) | Menu: Show Items / Hide Items · Disable/Enable SmartHiddenBar · Menu Bar Apps ▸ · Settings… · About · Support · Quit SmartHiddenBar. |
 | **Right-click empty space in the icon bar** | The same menu. |
-| **Hover empty menu bar space** (optional) | After about 0.3 s, items show; they hide again when the pointer leaves the bar. |
-| **Click empty menu bar space** (optional) | Show / hide. Clicks between two icons don't count: the bar must be empty 20 pt either side. |
+| **Hover empty menu bar space** (optional) | After about 0.3 s, items show; they hide again when the pointer leaves the bar. Paused while a SmartHiddenBar window is in front. |
+| **Click empty menu bar space** (optional) | Show / hide. Clicks between two icons don't count: the bar must be empty 20 pt either side. Paused while a SmartHiddenBar window is in front. |
 | **Click the clock** while hiding is active | Hiding lifts so Notification Center can open (macOS blocks it otherwise), and comes back when it closes. |
 
 Five global shortcuts are recordable in Settings:

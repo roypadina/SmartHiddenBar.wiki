@@ -15,6 +15,8 @@ An app with items on both sides is allowed by default; with **Apps on both sides
 
 So hiding is **per app, not per icon**. The list is re-evaluated when apps launch or quit, after wake or a display change, and by a 5 second poll (which also catches items an already-running app adds).
 
+A display change or wake lifts hiding while macOS re-lays out the bar. It comes back once, about 3 seconds after the last change; a display that keeps reconnecting holds it off for about 20 seconds at most. A click or shortcut applies at once.
+
 Safety valves:
 
 - Quitting, **Disable SmartHiddenBar**, or **Show Items**, releases the assertion and the full bar returns.

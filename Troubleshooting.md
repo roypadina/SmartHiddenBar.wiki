@@ -9,7 +9,11 @@ Log: `~/Library/Logs/SmartHiddenBar.log` (Settings → About → **Reveal log**)
 - **Accessibility not granted.** Without it the icon still appears (as a warning triangle), but nothing is read or hidden. See below.
 - **Lost the icon entirely?** Open SmartHiddenBar again from Finder or Raycast: it shows Settings.
 
-If the app's own icon gets parked, it releases the allow-list on its own and logs `own item … released`.
+If the app's own icon gets parked, it releases the allow-list on its own and logs `own item … released`. After the lock screen, display sleep or a display change, hiding comes back by itself within a few seconds (1.9.1); before that it stayed off, with a warning icon, until you clicked the icon.
+
+## Items show for a few seconds after plugging in a display or waking
+
+That is on purpose: SmartHiddenBar waits until the displays settle, then hides once, about 3 seconds after the last change.
 
 ## It stopped working after an update
 
